@@ -1,0 +1,108 @@
+{
+  "events": [
+    {
+      "id": 123,
+      "category": "animal welfare",
+      "title": "Cat Adoption Day",
+      "description": "Find your new feline friend at this event.",
+      "location": "Meow Town",
+      "date": "January 28, 2022",
+      "time": "12:00",
+      "petsAllowed": true,
+      "organizer": "Kat Laydee"
+    },
+    {
+      "id": 456,
+      "category": "food",
+      "title": "Community Gardening",
+      "description": "Join us as we tend to the community edible plants.",
+      "location": "Flora City",
+      "date": "March 14, 2022",
+      "time": "10:00",
+      "petsAllowed": true,
+      "organizer": "Fern Pollin"
+    },
+    {
+      "id": 789,
+      "category": "sustainability",
+      "title": "Beach Cleanup",
+      "description": "Help pick up trash along the shore.",
+      "location": "Playa Del Carmen",
+      "date": "July 22, 2022",
+      "time": "11:00",
+      "petsAllowed": false,
+      "organizer": "Carey Wales"
+    },
+    {
+      "id": 1001,
+      "category": "animal welfare",
+      "title": "Dog Adoption Day",
+      "description": "Find your new canine friend at this event.",
+      "location": "Woof Town",
+      "date": "August 28, 2022",
+      "time": "12:00",
+      "petsAllowed": true,
+      "organizer": "Dawg Dahd"
+    },
+    {
+      "id": 1002,
+      "category": "food",
+      "title": "Canned Food Drive",
+      "description": "Bring your canned food to donate to those in need.",
+      "location": "Tin City",
+      "date": "September 14, 2022",
+      "time": "3:00",
+      "petsAllowed": true,
+      "organizer": "Kahn Opiner"
+    },
+    {
+      "id": 1003,
+      "category": "sustainability",
+      "title": "Highway Cleanup",
+      "description": "Help pick up trash along the highway.",
+      "location": "Highway 50",
+      "date": "July 22, 2022",
+      "time": "11:00",
+      "petsAllowed": false,
+      "organizer": "Brody Kill"
+    }
+  ],
+  "organizations": [
+    {
+      "id": 1,
+      "name": "Green Earth Collective",
+      "description": "A community-driven non-profit focused on sustainable living education and urban farming initiatives.",
+      "address": "123 Harmony Ave, Chiang Mai",
+      "contactPerson": "Lina Sittichai",
+      "email": "hello@greenearth.th",
+      "phone": "+66 81 234 5678",
+      "website": "https://greenearth.th",
+      "establishedDate": "2017-03-21",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf6Hbq-f52cXX-N3Uwik8kYYj2g99V9mbQ6g&s"
+    },
+    {
+      "id": 2,
+      "name": "Northern Tech Volunteers",
+      "description": "Volunteers empowering rural schools with coding bootcamps, refurbished hardware, and mentorship programs.",
+      "address": "88 Innovation Rd, Chiang Mai",
+      "contactPerson": "Prasert Intanon",
+      "email": "contact@ntv.org",
+      "phone": "+66 98 765 4321",
+      "website": "https://ntv.org",
+      "establishedDate": "2015-11-05",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSaDbrXrMpd4Y_u-Ni2e1_Mdxz1WiMju2Ang&s"
+    },
+    {
+      "id": 3,
+      "name": "Hopeful Paws Foundation",
+      "description": "Animal welfare organization providing rescue, rehabilitation, and adoption services for stray animals across Chiang Mai.",
+      "address": "55 Pawprint Ln, Chiang Mai",
+      "contactPerson": "Mayuree Phanumas",
+      "email": "team@hopefulpaws.or.th",
+      "phone": "+66 84 555 9911",
+      "website": "https://hopefulpaws.or.th",
+      "establishedDate": "2019-08-12",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREQ-P24TzMKIyOgwUcmmOvyCUXFIvs01YniQ&s"
+    }
+  ]
+}
